@@ -29,11 +29,10 @@ function HomepageHeader() {
 }
 
 export default function Home() {
-  const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      title="Y3-Share"
+      description="Y3编辑器文档分享站（Y3-Share），BAIM 的个人技术笔记，分享 Y3 编辑器开发、AI 辅助开发与服务端部署经验。">
       <HomepageHeader />
       <main>
         <HomepageFeatures />

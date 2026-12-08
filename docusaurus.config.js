@@ -10,8 +10,8 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Y3-Share',
-  tagline: 'BAIM的个人网站，分享一些关于y3编辑器的小知识',
+  title: 'Y3编辑器文档分享站',
+  tagline: 'Y3-Share：BAIM 的个人技术笔记，分享关于 Y3 编辑器的小知识与文档',
   favicon: 'img/favicon.ico',
   markdown: {
     mermaid: true,
@@ -25,7 +25,7 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
+  url: 'https://b4im.cn',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
@@ -53,10 +53,6 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://gitee.com/baim00/Y3-Share-Website/tree/master/',
         },
         blog: {
           showReadingTime: true,
@@ -65,10 +61,6 @@ const config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://gitee.com/baim00/Y3-Share-Website/tree/master/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -87,9 +79,9 @@ const config = {
       // Replace with your project's social card
       image: 'img/docusaurus-social-card.jpg',
       navbar: {
-        title: 'Y3-Share',
+        title: 'Y3编辑器文档分享站',
         logo: {
-          alt: 'Y3-Share',
+          alt: 'Y3编辑器文档分享站',
           src: 'img/logo.svg',
         },
         items: [
@@ -99,7 +91,6 @@ const config = {
             position: 'left',
             label: '文档',
           },
-          {to: 'http://60.205.162.211:9888/', label: 'Y3QA', position: 'left'},
           {to: '/blog', label: '博客', position: 'left'},
           {
             href: 'https://github.com/BAIMOoo',
@@ -112,20 +103,16 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: '社区',
+            title: '文档',
             items: [
               {
-                label: '官方交流QQ群',
-                href: 'https://qm.qq.com/q/iA1rFlny2A',
+                label: '文档简介',
+                to: '/docs/intro',
               },
               {
-                label: 'Y3QA社区',
-                href: 'http://60.205.162.211:9888/',
+                label: 'Y3 AI 开发教程',
+                to: '/docs/ai',
               },
-              // {
-              //   label: 'X',
-              //   href: 'https://x.com/docusaurus',
-              // },
             ],
           },
           {
@@ -142,7 +129,8 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Y3-Share, Inc. Built with Docusaurus.`,
+        // 公安联网备案通过后，可在此处补充警徽图标及“桂公网安备 xxxxxxxxxxxx号”链接
+        copyright: `Copyright © ${new Date().getFullYear()} BAIM 个人学习笔记 · Y3-Share | <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">桂ICP备2026030104号-1</a>`,
       },
       prism: {
         theme: prismThemes.github,

@@ -1,12 +1,6 @@
 {
   "documents": [
     {
-      "source": "docs/关于Y3QA.md",
-      "from": "/docs/关于Y3QA",
-      "to": "/docs/y3qa",
-      "anchors": {}
-    },
-    {
       "source": "docs/简介.md",
       "from": "/docs/简介",
       "to": "/docs/intro",

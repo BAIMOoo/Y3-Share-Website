@@ -4,32 +4,29 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
+    title: 'Y3 编辑器开发笔记',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        整理 Y3 编辑器日常开发中的 UI 同步、补间动画、随机地形、线上问题定位与自定义脚本实践。
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: 'AI 辅助开发指南',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        记录主流编程 Agent、模型配置与 MCP 工具接入 Y3 工程的环境搭建与使用笔记。
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: '服务端部署教程',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        收录 Y3 TCP 与 WebSocket 服务端部署、数据库基础概念及联调示例文档。
       </>
     ),
   },
